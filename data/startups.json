@@ -1,0 +1,974 @@
+[
+  {
+    "company": "Redapto",
+    "founder": "Anirudh Pupneja",
+    "role": "Founder",
+    "city": "Bengaluru",
+    "sector": "AI agents",
+    "description": "AI agents and orchestration for complex business operations.",
+    "background": "Previously built a generative AI platform at Coinbase.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Python",
+      "Backend",
+      "APIs",
+      "Automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/redapto",
+    "website": "https://www.redapto.com/",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "past_companies": [
+      "Coinbase"
+    ]
+  },
+  {
+    "company": "Ressl AI",
+    "founder": "Abhishek E",
+    "role": "Co-founder & CTO",
+    "city": "Bengaluru",
+    "sector": "AI agents",
+    "description": "Infrastructure for training, evaluating and deploying autonomous agents.",
+    "background": "Studied at IIT Bombay.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Python",
+      "Machine Learning",
+      "Backend"
+    ],
+    "source": "https://www.ycombinator.com/companies/ressl-ai",
+    "website": "https://ressl.ai",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "education": [
+      "IIT Bombay"
+    ]
+  },
+  {
+    "company": "Ressl AI",
+    "founder": "Arushi Gandhi",
+    "role": "Co-founder & CEO",
+    "city": "Bengaluru",
+    "sector": "AI agents",
+    "description": "Infrastructure for training and evaluating autonomous agents.",
+    "background": "Previously associated with Microsoft and Google Scholar.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Machine Learning",
+      "Python",
+      "Automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/ressl-ai",
+    "website": "https://ressl.ai",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "past_companies": [
+      "Microsoft",
+      "Google Scholar"
+    ]
+  },
+  {
+    "company": "CORE",
+    "founder": "Manoj Koncha",
+    "role": "Founder",
+    "city": "Bengaluru",
+    "sector": "Developer tools",
+    "description": "Open-source, self-hostable personal AI assistant.",
+    "background": "Previously led backend and data engineering teams at Velocity and Emtropy Labs.",
+    "tags": [
+      "AI",
+      "Backend",
+      "Python",
+      "SQL",
+      "LLM",
+      "APIs",
+      "Data Engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/heysol",
+    "website": "",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "past_companies": [
+      "Velocity",
+      "Emtropy Labs"
+    ]
+  },
+  {
+    "company": "CORE",
+    "founder": "Manik Aggarwal",
+    "role": "Founder",
+    "city": "Bengaluru",
+    "sector": "Developer tools",
+    "description": "Open-source personal AI assistant that connects with apps.",
+    "background": "Former product manager at Velocity and data scientist at American Express.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Machine Learning",
+      "Data Engineering",
+      "Python"
+    ],
+    "source": "https://www.ycombinator.com/companies/heysol",
+    "website": "",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "past_companies": [
+      "Velocity",
+      "American Express"
+    ]
+  },
+  {
+    "company": "Bolna AI",
+    "founder": "Prateek Sachan",
+    "role": "CTO",
+    "city": "Bengaluru",
+    "sector": "Voice AI",
+    "description": "Voice agent infrastructure for Indian enterprise workflows.",
+    "background": "Technology leader at Bolna AI.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Python",
+      "Backend",
+      "APIs",
+      "Automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/bolna-ai/jobs",
+    "website": "https://bolna.ai",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "Bolna AI",
+    "founder": "Maitreya Wagh",
+    "role": "CEO",
+    "city": "Bengaluru",
+    "sector": "Voice AI",
+    "description": "Voice AI orchestration with multilingual enterprise applications.",
+    "background": "CEO of Bolna AI.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Automation",
+      "APIs",
+      "Backend"
+    ],
+    "source": "https://www.ycombinator.com/companies/bolna-ai/jobs",
+    "website": "https://bolna.ai",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "Infinity",
+    "founder": "Sidharth Choraria",
+    "role": "CTO",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "description": "Business banking and cross-border payments for companies.",
+    "background": "Worked on Amazon Appstore purchases and scaled systems at Paytm and MakeMyTrip.",
+    "tags": [
+      "Backend",
+      "APIs",
+      "SQL",
+      "JavaScript",
+      "Node.js",
+      "Data Engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/infinity",
+    "website": "https://www.infinityapp.in/",
+    "contact": "founders@infinityapp.in",
+    "contact_kind": "Public founder-team inbox",
+    "past_companies": [
+      "Amazon",
+      "Paytm",
+      "MakeMyTrip"
+    ]
+  },
+  {
+    "company": "Infinity",
+    "founder": "Sourav Choraria",
+    "role": "Founder & CEO",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "description": "Cross-border banking and payments for small businesses.",
+    "background": "Previously led growth at Paytm Money and co-founded ClinMD.",
+    "tags": [
+      "Fintech",
+      "APIs",
+      "Backend",
+      "SQL"
+    ],
+    "source": "https://www.ycombinator.com/companies/infinity",
+    "website": "https://www.infinityapp.in/",
+    "contact": "founders@infinityapp.in",
+    "contact_kind": "Public founder-team inbox",
+    "past_companies": [
+      "Paytm Money",
+      "ClinMD"
+    ]
+  },
+  {
+    "company": "OneFin",
+    "founder": "Pratish Gandhi",
+    "role": "Founder & CEO",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "description": "Lending infrastructure and financial services APIs.",
+    "background": "Founder of OneFin.",
+    "tags": [
+      "APIs",
+      "Backend",
+      "SQL",
+      "Node.js",
+      "Fintech"
+    ],
+    "source": "https://www.ycombinator.com/companies/onefin",
+    "website": "",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "100x",
+    "founder": "Shardul Lavekar",
+    "role": "Founder",
+    "city": "Bengaluru",
+    "sector": "Automation",
+    "description": "No-code automation and AI agent creation platform.",
+    "background": "BITS Pilani alumnus; previously led AI products at Airtel X Labs and co-founded Unlogged.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Automation",
+      "JavaScript",
+      "React",
+      "APIs"
+    ],
+    "source": "https://www.ycombinator.com/founders/shardul-lavekar",
+    "website": "",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "education": [
+      "BITS Pilani"
+    ],
+    "past_companies": [
+      "Airtel X Labs",
+      "Unlogged"
+    ]
+  },
+  {
+    "company": "Infer",
+    "founder": "Suneel Matham",
+    "role": "Founder",
+    "city": "Bengaluru",
+    "sector": "Voice AI",
+    "description": "AI tools for insurance workflows, including voice agents.",
+    "background": "IIT alumnus and co-founder of Infer.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Python",
+      "Machine Learning",
+      "Backend",
+      "Automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/infer/jobs/1DhbYdF-applied-ai-engineer",
+    "website": "",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "Clear",
+    "founder": "Ankit Solanki",
+    "role": "Founder & CTO",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "description": "Financial software for taxes, invoices and credit.",
+    "background": "Technical co-founder of Clear.",
+    "tags": [
+      "Backend",
+      "APIs",
+      "SQL",
+      "JavaScript",
+      "React",
+      "Fintech"
+    ],
+    "source": "https://www.ycombinator.com/companies/cleartax",
+    "website": "https://clear.in/",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "Craze",
+    "founder": "Kabir Nagral",
+    "role": "Co-founder & CEO",
+    "city": "Mumbai",
+    "sector": "Generative AI",
+    "description": "AI-assisted video editing and creative production.",
+    "background": "Studied computer science at Harvard before leaving to build Craze.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Computer Vision",
+      "React",
+      "APIs",
+      "Backend"
+    ],
+    "source": "https://www.ycombinator.com/companies/craze",
+    "website": "",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "education": [
+      "Harvard"
+    ]
+  },
+  {
+    "company": "Craze",
+    "founder": "Deepit Patil",
+    "role": "Co-founder & CTO",
+    "city": "Mumbai",
+    "sector": "Generative AI",
+    "description": "AI-assisted video editing and creative production.",
+    "background": "Studied computational mechanics at IIT Delhi before leaving to build Craze.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Computer Vision",
+      "React",
+      "APIs",
+      "Backend"
+    ],
+    "source": "https://www.ycombinator.com/companies/craze",
+    "website": "",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "education": [
+      "IIT Delhi"
+    ]
+  },
+  {
+    "company": "Kaagaz",
+    "founder": "Tamanjit Bindra",
+    "role": "Co-founder",
+    "city": "Gurugram",
+    "sector": "SaaS",
+    "description": "Mobile-first document scanning, management and productivity tools.",
+    "background": "Co-founded the mobile-first productivity business alongside two other repeat entrepreneurs.",
+    "tags": [
+      "React",
+      "JavaScript",
+      "APIs",
+      "Backend",
+      "Computer Vision",
+      "AI"
+    ],
+    "source": "https://kaagaz.app/joinus",
+    "website": "https://kaagaz.app",
+    "contact": "work@kaagaz.app",
+    "contact_kind": "Public careers inbox"
+  },
+  {
+    "company": "Kaagaz",
+    "founder": "Snehanshu Gandhi",
+    "role": "Co-founder",
+    "city": "Gurugram",
+    "sector": "SaaS",
+    "description": "Mobile-first document scanning, management and productivity tools.",
+    "background": "Co-founded the mobile-first productivity business alongside two other repeat entrepreneurs.",
+    "tags": [
+      "React",
+      "JavaScript",
+      "APIs",
+      "Backend",
+      "Computer Vision",
+      "AI"
+    ],
+    "source": "https://kaagaz.app/joinus",
+    "website": "https://kaagaz.app",
+    "contact": "work@kaagaz.app",
+    "contact_kind": "Public careers inbox"
+  },
+  {
+    "company": "Kaagaz",
+    "founder": "Gaurav Shrishrimal",
+    "role": "Co-founder",
+    "city": "Gurugram",
+    "sector": "SaaS",
+    "description": "Mobile-first document scanning, management and productivity tools.",
+    "background": "Co-founded the mobile-first productivity business alongside two other repeat entrepreneurs.",
+    "tags": [
+      "React",
+      "JavaScript",
+      "APIs",
+      "Backend",
+      "Computer Vision",
+      "AI"
+    ],
+    "source": "https://kaagaz.app/joinus",
+    "website": "https://kaagaz.app",
+    "contact": "work@kaagaz.app",
+    "contact_kind": "Public careers inbox"
+  },
+  {
+    "company": "Fieldproxy",
+    "founder": "Swaroop Vijayakumar",
+    "role": "Co-founder",
+    "city": "Chennai",
+    "sector": "SaaS",
+    "description": "Configurable field service management with scheduling, mobile tools and AI-powered workflows.",
+    "background": "Repeat entrepreneur with IIM Kozhikode background.",
+    "tags": [
+      "AI",
+      "LLM",
+      "React",
+      "JavaScript",
+      "Backend",
+      "APIs",
+      "Automation",
+      "SQL"
+    ],
+    "source": "https://www.ycombinator.com/companies/fieldproxy",
+    "website": "",
+    "contact": "swaroop@fieldproxy.com",
+    "contact_kind": "Public founder professional inquiry email",
+    "education": [
+      "IIM Kozhikode"
+    ]
+  },
+  {
+    "company": "Fieldproxy",
+    "founder": "Balakrishna Balasubramanian",
+    "role": "Co-founder",
+    "city": "Chennai",
+    "sector": "SaaS",
+    "description": "Configurable field service management with scheduling, mobile tools and AI-powered workflows.",
+    "background": "Technical co-founder with software-development experience.",
+    "tags": [
+      "AI",
+      "LLM",
+      "React",
+      "JavaScript",
+      "Backend",
+      "APIs",
+      "Automation",
+      "SQL"
+    ],
+    "source": "https://www.ycombinator.com/companies/fieldproxy",
+    "website": "",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "InferEdge",
+    "founder": "Aditya Mehta",
+    "role": "Founder & CEO",
+    "city": "Mumbai",
+    "sector": "AI agents",
+    "description": "Agentic workflows for investment research, portfolio management and financial risk.",
+    "background": "Former Goldman Sachs quant and Paysense team member; IIT Bombay graduate.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Python",
+      "Machine Learning",
+      "Data Engineering",
+      "Backend",
+      "APIs",
+      "Fintech"
+    ],
+    "source": "https://www.ycombinator.com/companies/inferedge",
+    "website": "https://www.inferedge.com",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "education": [
+      "IIT Bombay"
+    ],
+    "past_companies": [
+      "Goldman Sachs",
+      "Paysense"
+    ]
+  },
+  {
+    "company": "InferEdge",
+    "founder": "Amal Dani",
+    "role": "Co-founder",
+    "city": "Mumbai",
+    "sector": "AI agents",
+    "description": "Agentic workflows for investment research, portfolio management and financial risk.",
+    "background": "IIT Bombay computer science graduate who built investment tooling at Goldman Sachs.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Python",
+      "Machine Learning",
+      "Data Engineering",
+      "Backend",
+      "APIs",
+      "Fintech"
+    ],
+    "source": "https://www.ycombinator.com/companies/inferedge",
+    "website": "https://www.inferedge.com",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "education": [
+      "IIT Bombay"
+    ],
+    "past_companies": [
+      "Goldman Sachs"
+    ]
+  },
+  {
+    "company": "InferEdge",
+    "founder": "Omkar Ghaisas",
+    "role": "Co-founder",
+    "city": "Mumbai",
+    "sector": "AI agents",
+    "description": "Agentic workflows for investment research, portfolio management and financial risk.",
+    "background": "Corporate finance, wealth management and business development background.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Python",
+      "Machine Learning",
+      "Data Engineering",
+      "Backend",
+      "APIs",
+      "Fintech"
+    ],
+    "source": "https://www.ycombinator.com/companies/inferedge",
+    "website": "https://www.inferedge.com",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "Kosh",
+    "founder": "Sahil Bansal",
+    "role": "Co-founder",
+    "city": "Gurugram",
+    "sector": "Fintech",
+    "description": "Digital lending for blue-collar workers using a group-based credit model.",
+    "background": "IIT Delhi graduate, former Goldman Sachs quantitative strategist.",
+    "tags": [
+      "Fintech",
+      "SQL",
+      "Backend",
+      "APIs",
+      "Data Engineering",
+      "JavaScript"
+    ],
+    "source": "https://www.ycombinator.com/companies/kosh",
+    "website": "https://getkosh.com",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "education": [
+      "IIT Delhi"
+    ],
+    "past_companies": [
+      "Goldman Sachs"
+    ]
+  },
+  {
+    "company": "Kosh",
+    "founder": "Aayush Goel",
+    "role": "Co-founder",
+    "city": "Gurugram",
+    "sector": "Fintech",
+    "description": "Digital lending for blue-collar workers using a group-based credit model.",
+    "background": "IIT Delhi graduate and former Goldman Sachs employee.",
+    "tags": [
+      "Fintech",
+      "SQL",
+      "Backend",
+      "APIs",
+      "Data Engineering",
+      "JavaScript"
+    ],
+    "source": "https://www.ycombinator.com/companies/kosh",
+    "website": "https://getkosh.com",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "education": [
+      "IIT Delhi"
+    ],
+    "past_companies": [
+      "Goldman Sachs"
+    ]
+  },
+  {
+    "company": "EduRev",
+    "founder": "Hardik Dhamija",
+    "role": "Co-founder & COO",
+    "city": "Chandigarh",
+    "sector": "EdTech",
+    "description": "Digital educational resources and social learning for students.",
+    "background": "Operations leader at EduRev.",
+    "tags": [
+      "React",
+      "JavaScript",
+      "Backend",
+      "APIs",
+      "SQL",
+      "AI"
+    ],
+    "source": "https://www.ycombinator.com/companies/edurev",
+    "website": "https://edurev.in",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "EduRev",
+    "founder": "Kunaal Satija",
+    "role": "Founder & CEO",
+    "city": "Chandigarh",
+    "sector": "EdTech",
+    "description": "Digital educational resources and social learning for students.",
+    "background": "Leads the EduRev learning platform.",
+    "tags": [
+      "React",
+      "JavaScript",
+      "Backend",
+      "APIs",
+      "SQL",
+      "AI"
+    ],
+    "source": "https://www.ycombinator.com/companies/edurev",
+    "website": "https://edurev.in",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "Optifye.ai",
+    "founder": "Vivaan Baid",
+    "role": "Founder & CEO",
+    "city": "New Delhi",
+    "sector": "Computer Vision",
+    "description": "Uses computer vision to monitor manufacturing processes and shop-floor efficiency.",
+    "background": "Studied computer science and psychology at Duke; works on vision-based manufacturing analysis.",
+    "tags": [
+      "AI",
+      "Computer Vision",
+      "Machine Learning",
+      "Python",
+      "IoT",
+      "Backend",
+      "Data Engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/optifye-ai",
+    "website": "",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "education": [
+      "Duke"
+    ]
+  },
+  {
+    "company": "Optifye.ai",
+    "founder": "Kushal Mohta",
+    "role": "Co-founder",
+    "city": "New Delhi",
+    "sector": "Computer Vision",
+    "description": "Uses computer vision to monitor manufacturing processes and shop-floor efficiency.",
+    "background": "Studied electrical and computer engineering and computer science at Duke.",
+    "tags": [
+      "AI",
+      "Computer Vision",
+      "Machine Learning",
+      "Python",
+      "IoT",
+      "Backend",
+      "Data Engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/optifye-ai",
+    "website": "",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "education": [
+      "Duke"
+    ]
+  },
+  {
+    "company": "zingbus",
+    "founder": "Prashant Kumar",
+    "role": "Co-founder",
+    "city": "Gurugram",
+    "sector": "Mobility",
+    "description": "Digital bus travel platform with scheduling and pricing optimization.",
+    "background": "IIT Kharagpur graduate with Flipkart and OYO experience.",
+    "tags": [
+      "JavaScript",
+      "React",
+      "Backend",
+      "APIs",
+      "SQL",
+      "Data Engineering",
+      "Automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/zingbus",
+    "website": "",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "education": [
+      "IIT Kharagpur"
+    ],
+    "past_companies": [
+      "Flipkart",
+      "OYO"
+    ]
+  },
+  {
+    "company": "zingbus",
+    "founder": "Ravi Verma",
+    "role": "Co-founder & CTO",
+    "city": "Gurugram",
+    "sector": "Mobility",
+    "description": "Digital bus travel platform with scheduling and pricing optimization.",
+    "background": "Technology leader at zingbus.",
+    "tags": [
+      "JavaScript",
+      "React",
+      "Backend",
+      "APIs",
+      "SQL",
+      "Data Engineering",
+      "Automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/zingbus",
+    "website": "",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "zingbus",
+    "founder": "Mratunjay Beniwal",
+    "role": "Co-founder",
+    "city": "Gurugram",
+    "sector": "Mobility",
+    "description": "Digital bus travel platform with scheduling and pricing optimization.",
+    "background": "Co-founder of the intercity mobility platform.",
+    "tags": [
+      "JavaScript",
+      "React",
+      "Backend",
+      "APIs",
+      "SQL",
+      "Data Engineering",
+      "Automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/zingbus",
+    "website": "",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "Swipe",
+    "founder": "Sri Teja Allaparthi",
+    "role": "Co-founder",
+    "city": "Hyderabad",
+    "sector": "Fintech",
+    "description": "Billing and accounting software for small businesses.",
+    "background": "Co-founder of Swipe.",
+    "tags": [
+      "React",
+      "JavaScript",
+      "Backend",
+      "APIs",
+      "SQL",
+      "AI",
+      "Fintech"
+    ],
+    "source": "https://www.ycombinator.com/companies/swipe-2/jobs",
+    "website": "https://getswipe.in",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "Swipe",
+    "founder": "Aditya Vemuganti",
+    "role": "Co-founder",
+    "city": "Hyderabad",
+    "sector": "Fintech",
+    "description": "Billing and accounting software for small businesses.",
+    "background": "Co-founder of Swipe.",
+    "tags": [
+      "React",
+      "JavaScript",
+      "Backend",
+      "APIs",
+      "SQL",
+      "AI",
+      "Fintech"
+    ],
+    "source": "https://www.ycombinator.com/companies/swipe-2/jobs",
+    "website": "https://getswipe.in",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "Writesonic",
+    "founder": "Samanyou Garg",
+    "role": "Founder",
+    "city": "New Delhi",
+    "sector": "Generative AI",
+    "description": "AI-search visibility monitoring and content optimization.",
+    "background": "Founder of the AI search optimization platform.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Python",
+      "React",
+      "JavaScript",
+      "Backend",
+      "APIs"
+    ],
+    "source": "https://www.ycombinator.com/companies/writesonic/jobs",
+    "website": "https://writesonic.com/",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "Paasa",
+    "founder": "Nitish Sahni",
+    "role": "Founder & CEO",
+    "city": "Gurugram",
+    "sector": "Fintech",
+    "description": "Digital tools for Indian investors to access international markets.",
+    "background": "Co-founder and CEO of Paasa.",
+    "tags": [
+      "Fintech",
+      "React",
+      "JavaScript",
+      "Backend",
+      "APIs",
+      "SQL",
+      "Data Engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/paasa/jobs",
+    "website": "https://paasa.com",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "Paasa",
+    "founder": "Sparsh Sharma",
+    "role": "Co-founder",
+    "city": "Gurugram",
+    "sector": "Fintech",
+    "description": "Digital tools for Indian investors to access international markets.",
+    "background": "Co-founder of Paasa.",
+    "tags": [
+      "Fintech",
+      "React",
+      "JavaScript",
+      "Backend",
+      "APIs",
+      "SQL",
+      "Data Engineering"
+    ],
+    "source": "https://www.ycombinator.com/companies/paasa/jobs",
+    "website": "https://paasa.com",
+    "contact": "",
+    "contact_kind": "Not sourced"
+  },
+  {
+    "company": "xPay",
+    "founder": "Aniket Gupta",
+    "role": "Founder & CEO",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "description": "Cross-border payments and billing infrastructure for software businesses.",
+    "background": "Previously founded DisruptX Labs and a live-streaming platform.",
+    "tags": [
+      "Fintech",
+      "Backend",
+      "APIs",
+      "SQL",
+      "Node.js",
+      "JavaScript",
+      "Automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/xpay",
+    "website": "https://www.xpaycheckout.com/",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "past_companies": [
+      "DisruptX Labs"
+    ]
+  },
+  {
+    "company": "xPay",
+    "founder": "Rakshit Bansal",
+    "role": "Co-founder",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "description": "Cross-border payments and billing infrastructure for software businesses.",
+    "background": "Previously led technology teams at Observe.AI and Flipkart.",
+    "tags": [
+      "Fintech",
+      "Backend",
+      "APIs",
+      "SQL",
+      "Node.js",
+      "JavaScript",
+      "Automation"
+    ],
+    "source": "https://www.ycombinator.com/companies/xpay",
+    "website": "https://www.xpaycheckout.com/",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "past_companies": [
+      "Observe.AI",
+      "Flipkart"
+    ]
+  },
+  {
+    "company": "Yenmo",
+    "founder": "Ashutosh Purohit",
+    "role": "Co-founder",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "description": "Software for loans secured against investments.",
+    "background": "Previously worked at Navi and Swiggy.",
+    "tags": [
+      "Fintech",
+      "Backend",
+      "APIs",
+      "SQL",
+      "React",
+      "JavaScript"
+    ],
+    "source": "https://www.ycombinator.com/companies/yenmo",
+    "website": "https://yenmo.in/",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "past_companies": [
+      "Navi",
+      "Swiggy"
+    ]
+  },
+  {
+    "company": "Yenmo",
+    "founder": "Aryan Agarwal",
+    "role": "Co-founder",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "description": "Software for loans secured against investments.",
+    "background": "Previously worked at BrowserStack and founded a capital management company.",
+    "tags": [
+      "Fintech",
+      "Backend",
+      "APIs",
+      "SQL",
+      "React",
+      "JavaScript"
+    ],
+    "source": "https://www.ycombinator.com/companies/yenmo",
+    "website": "https://yenmo.in/",
+    "contact": "",
+    "contact_kind": "Not sourced",
+    "past_companies": [
+      "BrowserStack"
+    ]
+  }
+]

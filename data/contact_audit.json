@@ -1,0 +1,39 @@
+[
+  {
+    "address": "founders@infinityapp.in",
+    "source": "https://www.ycombinator.com/companies/infinity",
+    "type": "Public founder-team inbox",
+    "syntax": true,
+    "mx": [
+      "smtp.google.com"
+    ],
+    "mailbox": "unknown"
+  },
+  {
+    "address": "work@kaagaz.app",
+    "source": "https://kaagaz.app/joinus",
+    "type": "Public careers inbox",
+    "syntax": true,
+    "mx": [
+      "aspmx.l.google.com",
+      "alt3.aspmx.l.google.com",
+      "alt4.aspmx.l.google.com",
+      "dr6hsjbyzu7n4sw2lpnjctvan36lkdmonllfntwpfkwidt4bpw5q.mx-verification.google.com",
+      "alt1.aspmx.l.google.com",
+      "alt2.aspmx.l.google.com"
+    ],
+    "mailbox": "unknown"
+  },
+  {
+    "address": "swaroop@fieldproxy.com",
+    "source": "https://www.ycombinator.com/companies/fieldproxy",
+    "type": "Public founder professional inquiry email",
+    "syntax": true,
+    "mx": [
+      "mx2.zoho.com",
+      "mx.zoho.com",
+      "mx3.zoho.com"
+    ],
+    "mailbox": "unknown"
+  }
+]
